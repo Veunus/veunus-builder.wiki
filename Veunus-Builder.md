@@ -1,0 +1,1 @@
+An Operating System (OS) consists of the Boot Loader, Kernel, Drivers and User Applications that provide useable functionality. To maintain loose coupling, these components generally exist as separate repositories. The veunus-builder application collects all the necessary OS components, build them, and package it into a bootable image.
